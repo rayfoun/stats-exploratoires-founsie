@@ -16,9 +16,9 @@ MODE D'EMPLOI DU MODÈLE : supprimez ce bloc quand votre README est rempli.
 
 # Titre de votre projet
 
-**Équipe :** Prénom Nom, Prénom Nom · Statistiques exploratoires · *date*
+**Équipe :** Rayan FOUNSIE · Statistiques exploratoires · *date*
 
-**Jeu de données :** *nom du jeu* ([fiche](catalogue/nom_du_jeu/FICHE.md))
+**Jeu de données :** *super_heros* ([fiche](catalogue/super_heros/FICHE.md))
 
 ## Question
 
